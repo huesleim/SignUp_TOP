@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+body {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    height: 100dvh;
+}
+.container {
+    display: flex;
+    height: 100dvh;
+}
+.hero {
+    display: flex;
+    flex: 1;
+    height: 100%;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+.background-image {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.overlay {
+    position: absolute;
+    top: 25vh;
+    width: 100%;
+    height: 15vh;
+    background-color: black;
+    opacity: 0.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo {
+    height: 80%;
+    width: auto;
+}
+.site-title {
+    font-family: "Skranji", sans-serif;
+    color: white;
+    font-size: 52px;
+    font-weight: bold;
+}
+footer {
+    position: absolute;
+    color: white;
+    font-size: 12px;
+    bottom: 2px;
+}
+a {
+    color: white;
+}
+.form-container {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    background-color: #f9fafb;
+}
+h1 {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    max-height: 40vh;
+    padding: 15% 10% 5% 5%;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+form {
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+        rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+fieldset {
+    background-color: white;
+    width: auto;
+    max-height: 40vh;
+    display: flex;
+    flex-wrap: wrap;
+
+    border: none;
+    padding: 0;
+}
+fieldset p {
+    width: 100%;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 1% 0% 0% 5%;
+}
+input:invalid{
+    border: 2px solid red;
+}
+.inputs {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.input-container {
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    padding: 1% 5% 1% 5%;
+    justify-content: space-around;
+    font-family: Arial, Helvetica, sans-serif;
+}
+input {
+    height: 30px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+.bottom {
+    padding: 5% 5% 5% 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+button {
+    background-color: #596d48;
+    border: none;
+    border-radius: 1px;
+    color: white;
+    font-style: bold;
+    padding: 1% 2% 3% 2%;
+    width: 20%;
+    height: 30%;
+    border-radius: 5px;
+}
+.bottom a {
+    color: #596d48;
+    font-weight: bold;
+    text-decoration: none;
+}
